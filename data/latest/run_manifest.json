@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T16:46:35.275672+00:00",
-  "snapshot_id": "20261208T164635Z",
+  "generated_at_utc": "2026-12-09T02:37:04.219797+00:00",
+  "snapshot_id": "20261209T023704Z",
   "record_counts": {
     "countries_master": 248,
     "country_group_membership": 4249,
@@ -19,11 +19,11 @@
       "sha256": "15deb6f2de73801c0ca802e9451416fe6581d8fadf43a2ab0266136e40123d80"
     },
     "sources.csv": {
-      "sha256": "0f3639669032309de6244909459954b33c5bee8a3c34cd5726a9bcdc92fa4dd0"
+      "sha256": "1669bd77af049c8b9df2acbb7776403840b1bc14958ad44f7ed42ce773dbbc1d"
     },
     "unmapped_external_names.csv": {
       "sha256": "792b0d02cb3dec4cc96c1abda653aee3ecdef4cc149814be202b996d0d41f9ac"
     }
   },
-  "changelog_file": "data/changelog/changes_20261208T164635Z.md"
+  "changelog_file": "data/changelog/changes_20261209T023704Z.md"
 }

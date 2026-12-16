@@ -18572,15 +18572,6 @@
     "m49": "418",
     "source": "un_sdg",
     "group_type": "region",
-    "group_code": "929",
-    "group_name": "LDC Asia"
-  },
-  {
-    "iso3": "LAO",
-    "iso2": "LA",
-    "m49": "418",
-    "source": "un_sdg",
-    "group_type": "region",
     "group_code": "925",
     "group_name": "LLDC Asia"
   },
@@ -18592,15 +18583,6 @@
     "group_type": "region",
     "group_code": "432",
     "group_name": "Land Locked Developing Countries (LLDC)"
-  },
-  {
-    "iso3": "LAO",
-    "iso2": "LA",
-    "m49": "418",
-    "source": "un_sdg",
-    "group_type": "region",
-    "group_code": "199",
-    "group_name": "Least Developed Countries (LDC)"
   },
   {
     "iso3": "LAO",

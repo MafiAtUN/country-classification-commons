@@ -1,0 +1,29 @@
+{
+  "generated_at_utc": "2027-01-01T13:42:52.754426+00:00",
+  "snapshot_id": "20270101T134252Z",
+  "record_counts": {
+    "countries_master": 248,
+    "country_group_membership": 4247,
+    "country_classification_library": 4247,
+    "sources": 6,
+    "unmapped_external_names": 1
+  },
+  "files": {
+    "countries_master.csv": {
+      "sha256": "892f02c823ff79611e30900a35da9fef6f792b9ddf1c14bc449b2cc0670533b1"
+    },
+    "country_group_membership.csv": {
+      "sha256": "402eba29dac7ff00e8249e17627b27901f078186afca618c8cfc2c92723ab3d8"
+    },
+    "country_classification_library.csv": {
+      "sha256": "e5059dc9126f2a79d11cb1895ddd444c570a9c4c0849a0e1d4b83b265d0c6f91"
+    },
+    "sources.csv": {
+      "sha256": "d7d34ef7b5527f59915515e79f546377de12f0781ec210fd2b686bbea2e1c391"
+    },
+    "unmapped_external_names.csv": {
+      "sha256": "792b0d02cb3dec4cc96c1abda653aee3ecdef4cc149814be202b996d0d41f9ac"
+    }
+  },
+  "changelog_file": "data/changelog/changes_20270101T134252Z.md"
+}
